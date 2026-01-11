@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Student App</string>
+    <string name="hint_Reg_no">Registration number</string>
+    <string name="hint_Name">Student Name</string>
+    <string name="hint_Course">Course</string>
+    <string name="hint_Department">Department</string>
+    <string name="btn_Add">Add Students</string>
+    <string name="btn_View">View Students</string>
+    <string name="btn_Update">Update students</string>
+    <string name="btn_Delete">Delete Students</string>
+</resources>
